@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="98" height="98" viewBox="0 0 98 98">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectángulo_464952" data-name="Rectángulo 464952" width="65.357" height="51.349" fill="#6a4f05" stroke="#fff" stroke-width="2"/>
+    </clipPath>
+  </defs>
+  <g id="Grupo_1198077" data-name="Grupo 1198077" transform="translate(-289.609 -11611.898)">
+    <g id="Grupo_1177473" data-name="Grupo 1177473" transform="translate(289.609 11611.898)">
+      <ellipse id="Elipse_13609" data-name="Elipse 13609" cx="49" cy="49" rx="49" ry="49" transform="translate(0)" fill="#fff"/>
+      <g id="Grupo_1197804" data-name="Grupo 1197804" transform="translate(13.718 16.042)">
+        <g id="Grupo_1199578" data-name="Grupo 1199578" transform="translate(2.786 4.212)">
+          <g id="Grupo_1199577" data-name="Grupo 1199577" clip-path="url(#clip-path)">
+            <path id="Trazado_1063723" data-name="Trazado 1063723" d="M63.085,51.345l-60.708,0A2.3,2.3,0,0,1,0,48.986V14.029a2.3,2.3,0,0,1,2.345-2.36l20.971,0,.065-2.816a9.31,9.31,0,0,1,18.543-.637c.126,1.138.088,2.272.107,3.451l20.979.006a2.3,2.3,0,0,1,2.346,2.359V48.987a2.273,2.273,0,0,1-2.27,2.359M41.991,18.67l.033-2.342-2.129.019A2.37,2.37,0,0,1,37.351,14l.007-4.437a4.684,4.684,0,1,0-9.36,0L28.006,14a2.312,2.312,0,0,1-2.312,2.323l-2.36.013.028,2.328Zm4.69,2.234a2.33,2.33,0,0,1-2.348,2.433H21.026a2.33,2.33,0,0,1-2.349-2.332l-.01-4.672h-14l0,30.345H60.687l0-30.346h-14Z" transform="translate(0 0.001)" fill="#6a4f05" stroke="#fff" stroke-width="2"/>
+            <path id="Trazado_1063724" data-name="Trazado 1063724" d="M79.048,114.643H32.43a2.292,2.292,0,0,1-2.347-2.43,2.322,2.322,0,0,1,2.579-2.239H78.813a2.319,2.319,0,0,1,2.577,2.238,2.29,2.29,0,0,1-2.342,2.431" transform="translate(-23.059 -84.303)" fill="#6a4f05" stroke="#fff" stroke-width="2"/>
+            <path id="Trazado_1063725" data-name="Trazado 1063725" d="M79.048,174.643H32.43a2.292,2.292,0,0,1-2.347-2.43,2.322,2.322,0,0,1,2.579-2.239H78.813a2.319,2.319,0,0,1,2.577,2.238,2.29,2.29,0,0,1-2.342,2.431" transform="translate(-23.059 -130.298)" fill="#6a4f05" stroke="#fff" stroke-width="2"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

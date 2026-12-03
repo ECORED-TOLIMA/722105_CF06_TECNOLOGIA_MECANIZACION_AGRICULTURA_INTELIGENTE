@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="96" height="96" viewBox="0 0 96 96">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectángulo_465509" data-name="Rectángulo 465509" width="61" height="44.682" fill="#633f02"/>
+    </clipPath>
+  </defs>
+  <g id="Grupo_154427" data-name="Grupo 154427" transform="translate(-793.75 -2920.16)">
+    <path id="Elipse_5729" data-name="Elipse 5729" d="M48,0A48,48,0,1,1,0,48,48,48,0,0,1,48,0Z" transform="translate(793.75 2920.16)" fill="#feb241"/>
+    <g id="Grupo_1199838" data-name="Grupo 1199838" transform="translate(811.75 2946.161)">
+      <g id="Grupo_1199837" data-name="Grupo 1199837" clip-path="url(#clip-path)">
+        <path id="Trazado_1065563" data-name="Trazado 1065563" d="M42.836,44.673l-8.334.01a2.034,2.034,0,0,1-.371-4.02l2.449-.009V32.482H2.077A2.008,2.008,0,0,1,0,30.6V14a1.945,1.945,0,0,1,1.9-1.855l34.681,0V3.983l-2.271,0a2.054,2.054,0,0,1-1.775-1.891C32.461,1.3,33.1.005,34.138,0L43.1,0c1.042,0,1.735,1.309,1.649,2.109a2.07,2.07,0,0,1-2.013,1.874H40.667v8.162l18.276,0A1.975,1.975,0,0,1,61,14.007V30.6a2.008,2.008,0,0,1-2.06,1.881l-18.273,0v8.173l2.437,0a2.027,2.027,0,0,1-.268,4.016M36.58,16.222H4.068V28.393H36.58Zm20.353,0H40.668V28.393H56.933Z" transform="translate(0 0)" fill="#633f02"/>
+        <path id="Trazado_1065564" data-name="Trazado 1065564" d="M66.093,112.992,45.5,113a1.985,1.985,0,0,1-1.951-1.86c-.079-.8.495-2.136,1.586-2.136H66.361c1.036,0,1.58,1.218,1.575,1.963a1.942,1.942,0,0,1-1.843,2.024" transform="translate(-35.415 -88.668)" fill="#633f02"/>
+      </g>
+    </g>
+  </g>
+</svg>

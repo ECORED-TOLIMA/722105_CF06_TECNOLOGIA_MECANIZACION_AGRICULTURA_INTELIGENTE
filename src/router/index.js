@@ -4,7 +4,6 @@ import Curso from '@ecored-sena/boulder-kit/plugin/components/plantilla/Curso.vu
 import Glosario from '@ecored-sena/boulder-kit/plugin/components/Glosario.vue'
 import Referencias from '@ecored-sena/boulder-kit/plugin/components/Referencias.vue'
 import Creditos from '@ecored-sena/boulder-kit/plugin/components/Creditos.vue'
-
 const router = createRouter({
   history: createWebHashHistory(),
   routes: [
@@ -44,6 +43,12 @@ const router = createRouter({
           name: 'tema3',
           component: () =>
             import(/* webpackChunkName: "tema3" */ '../views/Tema3.vue'),
+        },
+        {
+          path: 'tema4',
+          name: 'tema4',
+          component: () =>
+            import(/* webpackChunkName: "tema4" */ '../views/Tema4.vue'),
         },
       ],
     },
@@ -102,5 +107,4 @@ const router = createRouter({
     }
   },
 })
-
 export default router

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="96" height="96" viewBox="0 0 96 96">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectángulo_465506" data-name="Rectángulo 465506" width="60" height="60.009" fill="#633f02"/>
+    </clipPath>
+  </defs>
+  <g id="Grupo_154427" data-name="Grupo 154427" transform="translate(-793.75 -2920.16)">
+    <path id="Elipse_5729" data-name="Elipse 5729" d="M48,0A48,48,0,1,1,0,48,48,48,0,0,1,48,0Z" transform="translate(793.75 2920.16)" fill="#feb241"/>
+    <g id="Grupo_1199834" data-name="Grupo 1199834" transform="translate(811.75 2938.159)">
+      <g id="Grupo_1199833" data-name="Grupo 1199833" clip-path="url(#clip-path)">
+        <path id="Trazado_1065555" data-name="Trazado 1065555" d="M47.392,60.008H12.6l-.018-1.947,3.857-.016,0-3.844L4.8,54.179A4.816,4.816,0,0,1,0,49.322L.006,14.458A4.842,4.842,0,0,1,4.971,9.673h6.64l.036-1.441L19.893,0,48.383,0l0,9.673h6.621A4.872,4.872,0,0,1,60,14.457l-.005,34.866a4.821,4.821,0,0,1-4.806,4.856L43.561,54.2l-.005,3.848,3.84,0ZM13.538,46.464l32.918,0,0-44.522H21.282l-.011,7.737-7.737.013ZM19.363,7.749,19.32,3.3,14.9,7.722ZM5.994,13.531l5.614,0L11.594,11.6l-6.782.026a2.882,2.882,0,0,0-2.875,3.021l0,31.812,1.918-.046,0-31a1.984,1.984,0,0,1,2.131-1.883M56.134,46.421l1.921-.008,0-31.92a2.862,2.862,0,0,0-2.862-2.874l-6.811-.014.012,1.916,5.938.036a1.926,1.926,0,0,1,1.807,1.995Zm-50.34.044h5.813V15.477H5.794Zm42.588,0H54.2V15.484H48.383Zm6.853,5.784c2.064,0,3.1-1.968,2.774-3.861l-55.975,0a3.211,3.211,0,0,0,.524,2.746,3.006,3.006,0,0,0,2.454,1.134Zm-13.62,1.944H18.377v3.891H41.615Z" transform="translate(0)" fill="#633f02"/>
+        <path id="Trazado_1065556" data-name="Trazado 1065556" d="M119.074,119.107H90.046V90.071h29.028ZM91.986,92l-.006,3.879,5.809.009.006-3.879Zm25.147,0H99.727v3.864h17.406ZM97.79,97.8h-5.8v19.353h5.8Zm1.937,19.353h17.406V97.8H99.727Z" transform="translate(-74.564 -74.584)" fill="#633f02"/>
+        <rect id="Rectángulo_465494" data-name="Rectángulo 465494" width="14.519" height="1.973" transform="translate(29.991 3.853)" fill="#633f02"/>
+        <rect id="Rectángulo_465495" data-name="Rectángulo 465495" width="14.519" height="1.955" transform="translate(29.991 11.606)" fill="#633f02"/>
+        <rect id="Rectángulo_465496" data-name="Rectángulo 465496" width="6.775" height="1.951" transform="translate(29.991 7.73)" fill="#633f02"/>
+        <rect id="Rectángulo_465497" data-name="Rectángulo 465497" width="1.95" height="5.799" transform="translate(38.71 9.68) rotate(-89.83)" fill="#633f02"/>
+        <rect id="Rectángulo_465498" data-name="Rectángulo 465498" width="13.558" height="1.954" transform="translate(27.087 29.019)" fill="#633f02"/>
+        <rect id="Rectángulo_465499" data-name="Rectángulo 465499" width="13.557" height="1.937" transform="translate(27.087 38.71)" fill="#633f02"/>
+        <rect id="Rectángulo_465500" data-name="Rectángulo 465500" width="9.675" height="1.972" transform="translate(30.97 25.157)" fill="#633f02"/>
+        <rect id="Rectángulo_465501" data-name="Rectángulo 465501" width="9.675" height="1.954" transform="translate(30.97 34.829)" fill="#633f02"/>
+        <rect id="Rectángulo_465502" data-name="Rectángulo 465502" width="1.935" height="1.972" transform="translate(27.087 25.157)" fill="#633f02"/>
+        <rect id="Rectángulo_465503" data-name="Rectángulo 465503" width="1.935" height="1.954" transform="translate(27.087 34.829)" fill="#633f02"/>
+        <rect id="Rectángulo_465504" data-name="Rectángulo 465504" width="1.933" height="1.972" transform="translate(19.344 25.158) rotate(-0.115)" fill="#633f02"/>
+        <rect id="Rectángulo_465505" data-name="Rectángulo 465505" width="1.931" height="1.954" transform="translate(19.348 34.829)" fill="#633f02"/>
+      </g>
+    </g>
+  </g>
+</svg>

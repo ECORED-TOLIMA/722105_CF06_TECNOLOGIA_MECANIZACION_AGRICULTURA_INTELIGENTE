@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="129" height="129" viewBox="0 0 129 129">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectángulo_465073" data-name="Rectángulo 465073" width="62.09" height="86.131" fill="#633f02"/>
+    </clipPath>
+  </defs>
+  <g id="Grupo_1198603" data-name="Grupo 1198603" transform="translate(0.341 0.492)">
+    <circle id="Elipse_13609" data-name="Elipse 13609" cx="64.5" cy="64.5" r="64.5" transform="translate(-0.341 -0.492)" fill="#e8cb91"/>
+    <g id="Grupo_1199233" data-name="Grupo 1199233" transform="translate(32.659 20.508)">
+      <path id="Trazado_1063893" data-name="Trazado 1063893" d="M0,104.257l62.084-.008V24.611l-13.945,0,.035,2.531,11.375.035,0,74.58-57.025-.009,0-74.6,11.4,0,.015-2.546L0,24.606Z" transform="translate(0 -18.126)" fill="#633f02"/>
+      <path id="Trazado_1063894" data-name="Trazado 1063894" d="M70.248,46.978l-5.548-.1,0-2.557h8.068v68.424h-50.3l0-68.42,7.99-.005.012,2.582-5.522.021,0,63.276,45.289,0Z" transform="translate(-16.556 -32.647)" fill="#633f02"/>
+      <path id="Trazado_1063895" data-name="Trazado 1063895" d="M39.814,112.145l8.005-8.083,7.9,7.824L72.9,94.692l8.048,8.059L55.691,128.014Zm3.6-.017,12.333,12.325,21.632-21.647-4.533-4.523L55.7,115.42,47.886,107.6Z" transform="translate(-29.329 -69.755)" fill="#633f02"/>
+      <g id="Grupo_1199232" data-name="Grupo 1199232">
+        <g id="Grupo_1199231" data-name="Grupo 1199231" clip-path="url(#clip-path)">
+          <path id="Trazado_1063896" data-name="Trazado 1063896" d="M90.972,17.244l-29.9.012L61.064,5.019l11.241,0A4.3,4.3,0,0,1,73.683.813,3.817,3.817,0,0,1,78.1.607,4.167,4.167,0,0,1,79.744,5l11.224.022Zm-13.79-12.2a4.334,4.334,0,0,0,0-1.8A1.427,1.427,0,0,0,75.8,2.536c-1.141.281-1.219,1.552-.91,2.477ZM88.507,7.556l-24.938.031.009,7.24L88.516,14.8Z" transform="translate(-44.983 0)" fill="#633f02"/>
+          <path id="Trazado_1063897" data-name="Trazado 1063897" d="M43.308,154.629l2.447-.6a17.506,17.506,0,1,0,33.994-8.241l2.406-.813a20.034,20.034,0,1,1-38.848,9.659" transform="translate(-31.903 -106.793)" fill="#633f02"/>
+          <path id="Trazado_1063898" data-name="Trazado 1063898" d="M74.492,94.543a17.56,17.56,0,0,0-22.975,8.411l-2.293-1.034A20.008,20.008,0,0,1,75.5,92.256Z" transform="translate(-36.26 -66.661)" fill="#633f02"/>
+          <rect id="Rectángulo_465067" data-name="Rectángulo 465067" width="19.668" height="2.553" transform="translate(11.38 73.321)" fill="#633f02"/>
+          <path id="Trazado_1063899" data-name="Trazado 1063899" d="M117.986,202.684l-.152-2.472a13.369,13.369,0,0,0,11.123-6.073l2.164,1.379a15.871,15.871,0,0,1-13.135,7.167" transform="translate(-86.803 -143.013)" fill="#633f02"/>
+          <path id="Trazado_1063900" data-name="Trazado 1063900" d="M170.258,169.2l-2.485-.453.195-2.325,2.5.009Z" transform="translate(-123.591 -122.598)" fill="#633f02"/>
+          <path id="Trazado_1063901" data-name="Trazado 1063901" d="M165.537,184.26l-2.295-1.126.853-2.124,2.4.653Z" transform="translate(-120.254 -133.342)" fill="#633f02"/>
+          <path id="Trazado_1063902" data-name="Trazado 1063902" d="M135.281,129.9a13.449,13.449,0,0,1-1.884-1.721l7.507-7.5,1.781,1.807Z" transform="translate(-98.268 -88.903)" fill="#633f02"/>
+          <rect id="Rectángulo_465068" data-name="Rectángulo 465068" width="2.624" height="2.581" transform="translate(29.138 45.223) rotate(-44.934)" fill="#633f02"/>
+          <rect id="Rectángulo_465069" data-name="Rectángulo 465069" width="2.513" height="2.586" transform="translate(32.143 42.202) rotate(-44.319)" fill="#633f02"/>
+          <rect id="Rectángulo_465070" data-name="Rectángulo 465070" width="5.816" height="2.638" transform="translate(25.975 10.525)" fill="#633f02"/>
+          <rect id="Rectángulo_465071" data-name="Rectángulo 465071" width="2.581" height="2.635" transform="matrix(1, -0.003, 0.003, 1, 37.622, 10.531)" fill="#633f02"/>
+          <rect id="Rectángulo_465072" data-name="Rectángulo 465072" width="2.633" height="2.48" transform="translate(33.447 13.157) rotate(-89.83)" fill="#633f02"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
