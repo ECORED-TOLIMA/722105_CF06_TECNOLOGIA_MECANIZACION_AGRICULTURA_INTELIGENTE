@@ -219,7 +219,7 @@ export default {
       {
         icono: 'fas fa-file-pdf',
         titulo: 'Descargar PDF',
-        download: 'downloads/dist.pdf',
+        download: 'downloads/722105_CF06_CFA.pdf',
       },
       {
         icono: 'fas fa-download',
@@ -369,7 +369,7 @@ export default {
     {
       referencia:
         "Software ERPNext. (s. f.). ERPNext: The only ERP you'll ever need.",
-      link: 'https://erpnext.com/',
+      link: '',
     },
   ],
   creditos: [

@@ -901,13 +901,13 @@
     .row.justify-content-center.align-items-stretch.mb-4.g-0
       .col-lg-7.col-12.order-lg-2.order-2
         .cajon.c01.px-4.py-3.h-100.w-100
-          p.mb-4 El trabajo en equipo consiste en la colaboración y coordinación de varias personas para alcanzar un objetivo común, mediante la distribución de responsabilidades, el intercambio de conocimientos y el apoyo mutuo. En las actividades de mantenimiento de maquinaria agrícola, permite integrar las habilidades del personal para realizar las tareas de manera organizada y eficiente.
+          p.mb-4 La gestión de la información y documentación comprende las actividades relacionadas con la recopilación, organización, registro, actualización, consulta y conservación de los documentos que se generan durante el mantenimiento de maquinaria agrícola. Su propósito es disponer de información confiable y accesible que permita conocer las condiciones de los equipos, hacer seguimiento a las intervenciones y respaldar las decisiones relacionadas con su funcionamiento y mantenimiento.
           .row.mb-0
             .col-lg-2.d-none.d-lg-block
               figure
                 img(src='@/assets/curso/temas/t3/img82.svg', alt='')
             .col.col-10
-              p.mb-0(data-aos="fade-down") Por ejemplo, durante el mantenimiento preventivo de un tractor, una persona puede encargarse de revisar el sistema de lubricación, otra de inspeccionar los componentes eléctricos y otra de verificar las condiciones de los neumáticos. Aunque cada integrante desarrolla una actividad específica, todos deben coordinar sus acciones para completar el mantenimiento de acuerdo con los procedimientos establecidos.
+              p.mb-0(data-aos="fade-down") Durante estas actividades se genera información sobre las inspecciones realizadas, las fallas identificadas, los procedimientos aplicados, los recursos utilizados y los resultados obtenidos. Por esta razón, es necesario establecer mecanismos para registrar y organizar los datos, de manera que puedan consultarse cuando se requiera realizar nuevas intervenciones o evaluar el mantenimiento.
       .col-lg-5.col-8.col-md-6.order-lg-1.order-1.mb-lg-0.mb-4
         figure
           img(src='@/assets/curso/temas/t3/img81.jpg', alt='')
